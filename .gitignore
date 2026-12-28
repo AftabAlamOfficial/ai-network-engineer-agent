@@ -1,0 +1,5 @@
+﻿.env
+saved_chats/
+venv/
+chat_log.txt
+__pycache__/
